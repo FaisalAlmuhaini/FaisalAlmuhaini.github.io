@@ -7,7 +7,8 @@ desktop.ini
 .vscode/
 *.code-workspace
 
-# Claude Code local overrides (keep CLAUDE.md tracked, ignore personal ones)
+# Claude Code instructions and local overrides (kept local only)
+CLAUDE.md
 CLAUDE.local.md
 .claude/settings.local.json
 
